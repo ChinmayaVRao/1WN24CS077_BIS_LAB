@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+~$*.docx
+WhatsApp Image*.jpeg
+handwritten_scans/
+report_assets/
+generate_report.py
+*.docx
+*.pdf
